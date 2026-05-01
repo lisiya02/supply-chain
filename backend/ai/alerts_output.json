@@ -1,0 +1,143 @@
+{
+  "total_alerts": 9,
+  "alerts": [
+    {
+      "batch_id": "BATCH-4627",
+      "product": "Palm Oil",
+      "producer": "Farm_13",
+      "distributor_id": "DIST-20",
+      "quantity": 928,
+      "last_location": "Retail",
+      "destination": "JB_Hub",
+      "fraud_probability": 0.9819,
+      "alert_level": "CRITICAL",
+      "fraud_types": [
+        "LONG_STORAGE_ANOMALY",
+        "DUPLICATE_BATCH_ID"
+      ],
+      "alert_timestamp": "2026-05-01T19:40:19.875245"
+    },
+    {
+      "batch_id": "BATCH-1924",
+      "product": "Palm Oil",
+      "producer": "Farm_14",
+      "distributor_id": "DIST-10",
+      "quantity": 646,
+      "last_location": "Storage",
+      "destination": "JB_Hub",
+      "fraud_probability": 0.8865,
+      "alert_level": "CRITICAL",
+      "fraud_types": [
+        "EXPIRED_GOODS_IN_TRANSIT"
+      ],
+      "alert_timestamp": "2026-05-01T19:40:19.875245"
+    },
+    {
+      "batch_id": "BATCH-7541",
+      "product": "Wheat",
+      "producer": "Farm_5",
+      "distributor_id": "DIST-44",
+      "quantity": 262,
+      "last_location": "Border",
+      "destination": "JB_Hub",
+      "fraud_probability": 0.9809,
+      "alert_level": "CRITICAL",
+      "fraud_types": [
+        "LONG_STORAGE_ANOMALY"
+      ],
+      "alert_timestamp": "2026-05-01T19:40:19.875245"
+    },
+    {
+      "batch_id": "BATCH-4486",
+      "product": "Rice",
+      "producer": "Farm_3",
+      "distributor_id": "DIST-01",
+      "quantity": 9468,
+      "last_location": "Border",
+      "destination": "Sabah_Hub",
+      "fraud_probability": 0.9283,
+      "alert_level": "CRITICAL",
+      "fraud_types": [
+        "SUSPICIOUS_BULK_PURCHASE"
+      ],
+      "alert_timestamp": "2026-05-01T19:40:19.875245"
+    },
+    {
+      "batch_id": "BATCH-7819",
+      "product": "Wheat",
+      "producer": "Farm_8",
+      "distributor_id": "DIST-27",
+      "quantity": 797,
+      "last_location": "Storage",
+      "destination": "Sabah_Hub",
+      "fraud_probability": 0.9103,
+      "alert_level": "CRITICAL",
+      "fraud_types": [
+        "EXPIRED_GOODS_IN_TRANSIT"
+      ],
+      "alert_timestamp": "2026-05-01T19:40:19.875245"
+    },
+    {
+      "batch_id": "BATCH-5748",
+      "product": "Wheat",
+      "producer": "Farm_20",
+      "distributor_id": "DIST-49",
+      "quantity": 575,
+      "last_location": "Farm",
+      "destination": "KL_Hub",
+      "fraud_probability": 0.9709,
+      "alert_level": "CRITICAL",
+      "fraud_types": [
+        "LONG_STORAGE_ANOMALY"
+      ],
+      "alert_timestamp": "2026-05-01T19:40:19.875245"
+    },
+    {
+      "batch_id": "BATCH-6486",
+      "product": "Palm Oil",
+      "producer": "Farm_5",
+      "distributor_id": "DIST-16",
+      "quantity": 198,
+      "last_location": "Farm",
+      "destination": "Sabah_Hub",
+      "fraud_probability": 0.9843,
+      "alert_level": "CRITICAL",
+      "fraud_types": [
+        "LONG_STORAGE_ANOMALY"
+      ],
+      "alert_timestamp": "2026-05-01T19:40:19.875245"
+    },
+    {
+      "batch_id": "BATCH-2015",
+      "product": "Rice",
+      "producer": "Farm_1",
+      "distributor_id": "DIST-27",
+      "quantity": 245,
+      "last_location": "Border",
+      "destination": "Sarawak_Hub",
+      "fraud_probability": 0.9483,
+      "alert_level": "CRITICAL",
+      "fraud_types": [
+        "EXPIRED_GOODS_IN_TRANSIT",
+        "LONG_STORAGE_ANOMALY"
+      ],
+      "alert_timestamp": "2026-05-01T19:40:19.875245"
+    },
+    {
+      "batch_id": "BATCH-7313",
+      "product": "Rice",
+      "producer": "Farm_18",
+      "distributor_id": "DIST-48",
+      "quantity": 894,
+      "last_location": "Storage",
+      "destination": "Sarawak_Hub",
+      "fraud_probability": 0.9998,
+      "alert_level": "CRITICAL",
+      "fraud_types": [
+        "LONG_STORAGE_ANOMALY",
+        "MISSING_SHIPMENT"
+      ],
+      "alert_timestamp": "2026-05-01T19:40:19.875245"
+    }
+  ]
+}
